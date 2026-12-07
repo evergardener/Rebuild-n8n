@@ -3552,7 +3552,6 @@
     "workflowSettings.hours": "小时",
     "workflowSettings.minutes": "分钟",
     "workflowSettings.name": "工作流名称",
-    "workflowSettings.noWorkflow": "- 无工作流 -",
     "workflowSettings.save": "@:_reusableBaseText.save",
     "workflowSettings.saveDataErrorExecution": "保存失败的生产执行记录",
     "workflowSettings.saveDataErrorExecutionOptions.defaultSave": "默认值 - {defaultValue}",
