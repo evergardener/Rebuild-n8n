@@ -4391,8 +4391,6 @@
     "projects.move.resource.modal.message": "\"{resourceName}\" 目前 {inPersonalProject}{inTeamProject}",
     "projects.move.resource.modal.message.team": "在“{resourceHomeProjectName}”项目中。",
     "projects.move.resource.modal.message.personal": "归\"{resourceHomeProjectName}\"所有。",
-    "projects.move.resource.modal.message.note": "备注",
-    "projects.move.resource.modal.message.sharingNote": "{note}：移动将删除此 {resourceTypeLabel} 的任何现有共享。",
     "projects.move.resource.modal.message.sharingInfo": "(当前与 {count} 个项目共享)",
     "projects.move.resource.modal.message.usedCredentials": "同时分享此工作流使用的 {usedCredentials}，以确保其能持续正常运行",
     "projects.move.resource.modal.message.usedCredentials.number": "{count} 个凭证",
